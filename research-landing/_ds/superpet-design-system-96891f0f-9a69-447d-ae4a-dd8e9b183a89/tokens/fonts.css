@@ -1,0 +1,7 @@
+/* Webfonts.
+   Manrope + Montserrat: exact families from the Figma file (Google Fonts).
+   TT Chocolates Trl Bold: self-hosted from fonts/ (uploaded trial file). Medium weight not yet provided.
+   Microsoft Sans Serif Regular (body): self-hosted from fonts/micross.ttf. */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@600;700&display=swap');
+@font-face{font-family:"TT Chocolates Trl";src:url('../fonts/TT_Chocolates_Trial_Bold.otf') format('opentype');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Microsoft Sans Serif";src:url('../fonts/micross.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
